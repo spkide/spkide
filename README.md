@@ -1,4 +1,4 @@
-![MasterHead](https://i.pinimg.com/736x/7f/20/2d/7f202d4187da2e5202747468dcaaebef.jpg)
+![MasterHead](https://gifs.alphacoders.com/gifs/view/223323)
 
 99 bugs in the code
   99 bugs in the code
