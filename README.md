@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/spkide/spkide/main/assets/perfil.gif" width="540" alt="spkide"/>
+  <img src="https://giffiles.alphacoders.com/223/223323.gif" width="540" alt="spkide"/>
 </p>
 
 <p align="center">
@@ -50,7 +50,7 @@ spkide@kali:~$ cat sobre_mi.md
 Programador con un fuerte interés en ciberseguridad, actualmente **preparándome para pentesting junior**. Escribo software en varios lenguajes, practico seguridad ofensiva y defensiva **únicamente en entornos de laboratorio controlados** (CTFs, TryHackMe, Hack The Box) y documento lo que aprendo en el camino.
 
 ```text
-[+] Trabajando en : en processo...
+[+] Trabajando en : <tu proyecto actual>
 [+] Objetivo      : Pentester Jr
 [+] Estudiando    : enumeración, explotación web, escalada de privilegios, reportes
 [+] Metodología   : reconocer > enumerar > explotar > escalar > reportar
