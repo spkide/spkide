@@ -1,5 +1,3 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:031B4E,100:0A6EBD&height=220&section=header&text=%F0%9F%90%A0%20ESCAPAIDE%20%F0%9F%90%A1&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Desarrollador%20%C2%B7%20Aspirante%20a%20Pentester%20Jr&descAlignY=60&animation=fadeIn" width="100%" alt="Escapaide"/>
-
 <img src="aquarium.svg" width="100%" alt="Acuario"/>
 
 <p align="center">
