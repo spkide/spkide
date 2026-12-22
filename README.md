@@ -1,7 +1,18 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:031B4E,100:0A6EBD&height=220&section=header&text=%F0%9F%90%A0%20ESCAPAIDE%20%F0%9F%90%A1&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Desarrollador%20%C2%B7%20Aspirante%20a%20Pentester%20Jr&descAlignY=60&animation=fadeIn" width="100%" alt="Escapaide"/>
 
-<!-- Peces animados: sube aquarium.svg junto a este README y borra las marcas de comentario de la línea siguiente -->
-<!-- <img src="aquarium.svg" width="100%" alt="Acuario"/> -->
+<img src="aquarium.svg" width="100%" alt="Acuario"/>
+
+<p align="center">
+  <img src="https://giffiles.alphacoders.com/223/223323.gif" width="540" alt="Escapaide"/>
+</p>
+
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=4CC9F0&center=true&vCenter=true&width=620&lines=%24+whoami;Escapaide;%24+sudo+apt+install+conocimiento;%24+nmap+-sV+mi_futuro;Camino+a+Pentester+Jr+%F0%9F%8E%AF" alt="typing"/>
+</p>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=spkide&style=flat-square&color=0A6EBD&labelColor=031B4E&label=VISITAS+AL+PERFIL" alt="visitas"/>
+</p>
 
 ## 🐠 Sobre mí
 
@@ -13,35 +24,18 @@ Soy Escapaide, programador con un fuerte interés en ciberseguridad, actualmente
 
 > 🦀 99 bugs en el código. Tomo uno, lo parcheo... 127 bugs en el código ¯\\\_(ツ)\_/¯
 
-## 🐚 Stack
+## 🦑 Stack
 
-<p align="center">
-<img src="https://img.shields.io/badge/Ruby-031B4E?style=for-the-badge&logo=ruby&logoColor=4CC9F0" alt="Ruby"/>
-<img src="https://img.shields.io/badge/Python-031B4E?style=for-the-badge&logo=python&logoColor=4CC9F0" alt="Python"/>
-<img src="https://img.shields.io/badge/JavaScript-031B4E?style=for-the-badge&logo=javascript&logoColor=4CC9F0" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/C-031B4E?style=for-the-badge&logo=c&logoColor=4CC9F0" alt="C"/>
-<img src="https://img.shields.io/badge/C++-031B4E?style=for-the-badge&logo=cplusplus&logoColor=4CC9F0" alt="C++"/>
-<img src="https://img.shields.io/badge/Bash-031B4E?style=for-the-badge&logo=gnubash&logoColor=4CC9F0" alt="Bash"/>
-</p>
+<img src="stack.svg" width="100%" alt="Stack: Ruby, Python, JavaScript, C, C++, Bash, VSCodium, Vim, Git, Docker, Obsidian, SQLite, Linux, Kali Linux, Nmap, Burp Suite, Wireshark"/>
 
-<p align="center">
-<img src="https://img.shields.io/badge/VSCodium-031B4E?style=for-the-badge&logo=vscodium&logoColor=4CC9F0" alt="VSCodium"/>
-<img src="https://img.shields.io/badge/Vim-031B4E?style=for-the-badge&logo=vim&logoColor=4CC9F0" alt="Vim"/>
-<img src="https://img.shields.io/badge/Git-031B4E?style=for-the-badge&logo=git&logoColor=4CC9F0" alt="Git"/>
-<img src="https://img.shields.io/badge/Docker-031B4E?style=for-the-badge&logo=docker&logoColor=4CC9F0" alt="Docker"/>
-<img src="https://img.shields.io/badge/Obsidian-031B4E?style=for-the-badge&logo=obsidian&logoColor=4CC9F0" alt="Obsidian"/>
-<img src="https://img.shields.io/badge/SQLite-031B4E?style=for-the-badge&logo=sqlite&logoColor=4CC9F0" alt="SQLite"/>
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Linux-031B4E?style=for-the-badge&logo=linux&logoColor=4CC9F0" alt="Linux"/>
-<img src="https://img.shields.io/badge/Kali_Linux-031B4E?style=for-the-badge&logo=kalilinux&logoColor=4CC9F0" alt="Kali_Linux"/>
-<img src="https://img.shields.io/badge/Nmap-031B4E?style=for-the-badge&logo=nmap&logoColor=4CC9F0" alt="Nmap"/>
-<img src="https://img.shields.io/badge/Burp_Suite-031B4E?style=for-the-badge&logo=burpsuite&logoColor=4CC9F0" alt="Burp_Suite"/>
-<img src="https://img.shields.io/badge/Wireshark-031B4E?style=for-the-badge&logo=wireshark&logoColor=4CC9F0" alt="Wireshark"/>
-</p>
+**Rol:** Programador / Aspirante a Pentester Jr · **OS:** Linux · **Editores:** VSCodium, Vim · **Lenguajes:** Ruby, Python, JS, C, C++, Bash · **Notas:** Obsidian · **Estado:** Aprendiendo en público
 
 ## 🤿 Ruta de buceo
+
+<p align="center">
+<img src="https://img.shields.io/badge/TryHackMe-031B4E?style=for-the-badge&logo=tryhackme&logoColor=4CC9F0" alt="TryHackMe"/>
+<img src="https://img.shields.io/badge/Hack_The_Box-031B4E?style=for-the-badge&logo=hackthebox&logoColor=4CC9F0" alt="Hack_The_Box"/>
+</p>
 
 | Etapa | Estado |
 |:--|:-:|
@@ -63,12 +57,20 @@ Practico reconocimiento y enumeración, OWASP Top 10, escalada de privilegios en
 ## 🌊 Estadísticas
 
 <p align="center">
+<img src="https://streak-stats.demolab.com?user=spkide&background=031B4E&ring=4CC9F0&fire=4CC9F0&currStreakLabel=4CC9F0&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=ffffff&stroke=0A6EBD&border=0A6EBD&locale=es" alt="racha"/>
+</p>
+
+<p align="center">
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=spkide&show_icons=true&bg_color=031B4E&title_color=4CC9F0&text_color=ffffff&icon_color=4CC9F0&border_color=0A6EBD&locale=es" alt="estadísticas"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=spkide&layout=compact&bg_color=031B4E&title_color=4CC9F0&text_color=ffffff&icon_color=4CC9F0&border_color=0A6EBD&locale=es" alt="lenguajes"/>
 </p>
 
 ## 📬 Contacto
 
-[LinkedIn](https://www.linkedin.com/in/francisco-enrique-gonzalez-montejo-222921452/) · [Email](mailto:spkide1@gmail.com) · [GitHub](https://github.com/spkide)
+<p align="center">
+<a href="https://www.linkedin.com/in/francisco-enrique-gonzalez-montejo-222921452/"><img src="https://img.shields.io/badge/LinkedIn-031B4E?style=for-the-badge&logo=linkedin&logoColor=4CC9F0" alt="LinkedIn"/></a>
+<a href="mailto:spkide1@gmail.com"><img src="https://img.shields.io/badge/Email-031B4E?style=for-the-badge&logo=gmail&logoColor=4CC9F0" alt="Email"/></a>
+<a href="https://github.com/spkide"><img src="https://img.shields.io/badge/GitHub-031B4E?style=for-the-badge&logo=github&logoColor=4CC9F0" alt="GitHub"/></a>
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:031B4E,100:0A6EBD&height=110&section=footer" width="100%" alt="olas"/>
